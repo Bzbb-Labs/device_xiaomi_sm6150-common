@@ -6,3 +6,6 @@ type sysfs_torch, fs_type, sysfs_type;
 
 # Touchpanel
 type sysfs_touchpanel, fs_type, sysfs_type;
+
+# UFS queue tuning
+type vendor_sysfs_ufs_queue, fs_type, sysfs_type;
